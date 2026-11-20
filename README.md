@@ -1,4 +1,4 @@
-Android internals, Linux, reverse engineering, automation, and making proprietary software slightly less proprietary.
+Mostly interested in Android internals, Linux, reverse engineering and automation.
 
 Start with: [oems24-audit](https://github.com/keyarr/oems24-audit) if you like reverse engineering, [degoogle-my-galaxy](https://github.com/keyarr/degoogle-my-galaxy) if you don't like Google.
 
